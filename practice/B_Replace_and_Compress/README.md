@@ -1,4 +1,4 @@
-# <B. Replace and Compress>
+# B. Replace and Compress
 
 **Problem:** <https://codeforces.com/contest/2276/problem/B>
 **Tags:** strings, observation
