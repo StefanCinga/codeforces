@@ -1,6 +1,6 @@
 # A. Youmu Konpaku
 
-**Problem:** <[https://codeforces.com/contest/2288/problem/A>
+**Problem:** <https://codeforces.com/contest/2288/problem/A>
 **Tags:** brute force, math, simulation
 
 ## Idea
